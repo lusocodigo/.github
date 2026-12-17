@@ -49,4 +49,4 @@ O código-fonte do compilador é e continuará a ser **gratuito e aberto (Licen�
 3. **Artigos oficiais da marca** (camisolas, autocolantes e material de apoio ao projeto).
 4. **Conteúdos e serviços educativos futuros** (guiões impressos, oficinas e formação).
 
-> **Estado atual (`0.2.0`):** ainda não existem plataformas ou contas de apoio ativas. Instituições, educadores e potenciais parceiros interessados podem acompanhar o projeto e entrar em contacto através da organização **`lusocodigo`** ou consultar a [Visão Institucional completa](https://github.com/lusocodigo/lusocodigo/blob/main/documentacao/VISAO_INSTITUCIONAL.md).
+> **Estado atual (`0.2.0`):** ainda não existem plataformas ou contas de apoio ativas. Instituições, educadores e potenciais parceiros interessados podem acompanhar o projeto em **[lusocodigo.org](https://lusocodigo.org)**, contactar **`geral@lusocodigo.org`** ou consultar a [Visão Institucional completa](https://github.com/lusocodigo/lusocodigo/blob/main/documentacao/VISAO_INSTITUCIONAL.md).
