@@ -10,9 +10,11 @@
 
 ---
 
-## Missão
+## Missão e Soberania Tecnológica Lusófona
 
-O **LusoCódigo** nasce para tornar a programação de baixo, médio e alto nível acessível em **Português Clássico e rigoroso** para toda a comunidade lusófona. Em vez de esconder a máquina ou depender de palavras em inglês, separa claramente a linguagem da arquitetura através de tabelas externas em texto estruturado validadas por esquema.
+O **LusoCódigo** é um projeto aberto e voluntário (sob **Licença MIT**) criado para remover a barreira linguística no ensino da programação e contribuir para a autonomia educativa e soberania tecnológica dos países e comunidades de língua portuguesa.
+
+Em vez de obrigar mais de 260 milhões de falantes de Português a dominar primeiro o inglês técnico para compreender como funciona o computador, o LusoCódigo separa claramente a linguagem da arquitetura através de tabelas externas em texto estruturado validadas por esquema — permitindo aprender toda a cadeia da computação, do binário visual ao alto nível, em **Português Clássico e rigoroso**.
 
 ## Arquitetura em 7 Níveis Pedagógicos
 
@@ -32,6 +34,19 @@ O **LusoCódigo** nasce para tornar a programação de baixo, médio e alto nív
 - **Saídas nativas:** executáveis e objetos para Linux, Windows e macOS, binário puro e hexadecimal Intel
 - **Ferramentas integradas:** simulador passo a passo, desmontador bidirecional, **Raio-X Pedagógico**, servidor de editor e extensão oficial para **Visual Studio Code** e **Antigravity IDE**
 
-## Estado Atual
+## Transparência e Colaboração Humana
 
-O compilador principal (`lusocodigo`) encontra-se na versão **`0.2.0`** (pré-lançamento experimental em preparação para abertura pública, compatível com **Python >= 3.12** e validado continuamente em Linux, Windows e macOS).
+O LusoCódigo nasce da iniciativa de um fundador autodidata em aprendizagem contínua, tendo a base inicial (`0.2.0` — pré-lançamento experimental) sido prototipada com apoio intensivo de Inteligência Artificial sob verificação automatizada, tipagem estrita e regras explícitas de auditoria (`AGENTS.md` e `CONTRIBUTING.md`).
+
+Por estar em fase experimental e visar impacto educativo real, **programadores, professores, linguistas e estudantes são convidados a auditar, testar e evoluir o projeto** em conjunto.
+
+## Sustentabilidade e Apoio Futuro
+
+O código-fonte do compilador é e continuará a ser **gratuito e aberto (Licença MIT)**. Para garantir a manutenção contínua, a infraestrutura e a dedicação de tempo ao desenvolvimento após a maturação do projeto, o plano institucional prevê quatro vias complementares de sustentabilidade:
+
+1. **Apoio comunitário voluntário** (patrocínios recorrentes ou pontuais, como *GitHub Sponsors*).
+2. **Parcerias educativas, institucionais e governamentais** com escolas, universidades e programas públicos lusófonos.
+3. **Artigos oficiais da marca** (camisolas, autocolantes e material de apoio ao projeto).
+4. **Conteúdos e serviços educativos futuros** (guiões impressos, oficinas e formação).
+
+> **Estado atual (`0.2.0`):** ainda não existem plataformas ou contas de apoio ativas. Instituições, educadores e potenciais parceiros interessados podem acompanhar o projeto e entrar em contacto através da organização **`lusocodigo`** ou consultar a [Visão Institucional completa](https://github.com/lusocodigo/lusocodigo/blob/main/documentacao/VISAO_INSTITUCIONAL.md).
