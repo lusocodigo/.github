@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logotipo_lusocodigo.png" alt="Logótipo LusoCódigo" width="140" />
+  <img src="logotipo_lusocodigo.png" alt="Logótipo LusoCódigo" width="220" />
 </p>
 
 <h1 align="center">LusoCódigo (<code>.luso</code>)</h1>
