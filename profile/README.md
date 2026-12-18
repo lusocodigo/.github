@@ -5,7 +5,8 @@
 <h1 align="center">LusoCódigo (<code>.luso</code>)</h1>
 
 <p align="center">
-  <strong>Compilador multinível em Português Clássico e rigoroso — do silício ao alto nível, sem dependências externas em tempo de execução.</strong>
+  <strong>Aprende a programar em Português — do teu primeiro código ao coração do computador.</strong><br />
+  Compilador multinível pedagógico (Níveis 0.1 a 3) em Português Clássico, multi-arquitetura e sem dependências externas em tempo de execução.
 </p>
 
 ---
@@ -49,4 +50,4 @@ O código-fonte do compilador é e continuará a ser **gratuito e aberto (Licen�
 3. **Artigos oficiais da marca** (camisolas, autocolantes e material de apoio ao projeto).
 4. **Conteúdos e serviços educativos futuros** (guiões impressos, oficinas e formação).
 
-> **Estado atual (`0.2.0`):** ainda não existem plataformas ou contas de apoio ativas. Instituições, educadores e potenciais parceiros interessados podem acompanhar o projeto em **[lusocodigo.org](https://lusocodigo.org)**, contactar **`geral@lusocodigo.org`** ou consultar a [Visão Institucional completa](https://github.com/lusocodigo/lusocodigo/blob/main/documentacao/VISAO_INSTITUCIONAL.md).
+> **Estado atual (`0.2.0`):** pacote disponível para instalação imediata com `python -m pip install lusocodigo` no PyPI (ainda sem plataformas de doação ativas). Instituições, educadores e potenciais parceiros interessados podem acompanhar o projeto em **[lusocodigo.org](https://lusocodigo.org)**, contactar **`geral@lusocodigo.org`** ou consultar a [Visão Institucional completa](https://github.com/lusocodigo/lusocodigo/blob/main/documentacao/VISAO_INSTITUCIONAL.md).
