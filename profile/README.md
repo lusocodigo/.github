@@ -27,7 +27,7 @@ Em vez de obrigar mais de 260 milhões de falantes de Português a dominar prime
 | **0.4** | Montagem Luso | Ordem uniforme `origem → destino` com preposições em Português |
 | **1** | Montagem Portátil | Registos universais e síntese automática multi-arquitetura |
 | **2** | Estruturado | Tipagem estática, funções, ciclos naturais, gestão de memória e blocos `montador_início` |
-| **3** | Alto Nível | Estruturas, listas, dicionários, textos, contagem automática de referências e biblioteca padrão |
+| **3** | Alto Nível | Estruturas, listas e listas genéricas (`lista[Tipo]`), dicionários, textos, referências `fraco` seguras, contagem automática de referências e biblioteca padrão |
 
 ## Arquiteturas e Formatos Suportados
 
@@ -37,7 +37,7 @@ Em vez de obrigar mais de 260 milhões de falantes de Português a dominar prime
 
 ## Transparência e Colaboração Humana
 
-O LusoCódigo nasce da iniciativa de um fundador autodidata em aprendizagem contínua, tendo a base inicial (`0.2.0` — pré-lançamento experimental) sido prototipada com apoio intensivo de Inteligência Artificial sob verificação automatizada, tipagem estrita e regras explícitas de auditoria (`AGENTS.md` e `CONTRIBUTING.md`).
+O LusoCódigo nasce da iniciativa de um fundador autodidata em aprendizagem contínua, tendo a base inicial (`0.3.0` — pré-lançamento experimental) sido prototipada com apoio intensivo de Inteligência Artificial sob verificação automatizada, tipagem estrita e regras explícitas de auditoria (`AGENTS.md` e `CONTRIBUTING.md`).
 
 Por estar em fase experimental e visar impacto educativo real, **programadores, professores, linguistas e estudantes são convidados a auditar, testar e evoluir o projeto** em conjunto.
 
@@ -50,4 +50,13 @@ O código-fonte do compilador é e continuará a ser **gratuito e aberto (Licen�
 3. **Artigos oficiais da marca** (camisolas, autocolantes e material de apoio ao projeto).
 4. **Conteúdos e serviços educativos futuros** (guiões impressos, oficinas e formação).
 
-> **Estado atual (`0.2.0`):** pacote disponível para instalação imediata com `python -m pip install lusocodigo` no PyPI (ainda sem plataformas de doação ativas). Instituições, educadores e potenciais parceiros interessados podem acompanhar o projeto em **[lusocodigo.org](https://lusocodigo.org)**, contactar **`geral@lusocodigo.org`** ou consultar a [Visão Institucional completa](https://github.com/lusocodigo/lusocodigo/blob/main/documentacao/VISAO_INSTITUCIONAL.md).
+## Comunidade e Canais Oficiais
+
+- **Página Oficial:** [lusocodigo.org](https://lusocodigo.org)
+- **Discussões no GitHub (*Discussions*):** [github.com/lusocodigo/lusocodigo/discussions](https://github.com/lusocodigo/lusocodigo/discussions)
+- **Registos Abertos (*Issues*):** [github.com/lusocodigo/lusocodigo/issues](https://github.com/lusocodigo/lusocodigo/issues)
+- **Discord da Comunidade:** [discord.gg/ZHUwz3UFt9](https://discord.gg/ZHUwz3UFt9)
+- **Redes Sociais:** [X (`@Lusocodigo`)](https://x.com/Lusocodigo) · [Bluesky (`@lusocodigo.bsky.social`)](https://bsky.app/profile/lusocodigo.bsky.social) · [TikTok (`@lusocodigo`)](https://www.tiktok.com/@lusocodigo)
+- **PyPI:** [pypi.org/project/lusocodigo](https://pypi.org/project/lusocodigo/) (`python -m pip install lusocodigo`)
+
+> **Estado atual (`0.3.0`):** pacote disponível para instalação imediata com `python -m pip install lusocodigo` no PyPI (ainda sem plataformas de doação ativas). Instituições, educadores e potenciais parceiros interessados podem acompanhar o projeto em **[lusocodigo.org](https://lusocodigo.org)**, contactar **`geral@lusocodigo.org`** ou consultar a [Visão Institucional completa](https://github.com/lusocodigo/lusocodigo/blob/main/documentacao/VISAO_INSTITUCIONAL.md).
