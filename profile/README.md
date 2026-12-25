@@ -6,7 +6,19 @@
 
 <p align="center">
   <strong>Aprende a programar em Português — do teu primeiro código ao coração do computador.</strong><br />
-  Compilador multinível pedagógico (Níveis 0.1 a 3) em Português Clássico, multi-arquitetura e sem dependências externas em tempo de execução.
+  Linguagem de programação <strong>100% Português</strong> e compilador multinível pedagógico (Níveis 0.1 a 3), multi-arquitetura e sem dependências externas em tempo de execução.
+</p>
+
+<p align="center">
+  <a href="https://lusocodigo.org/jogos/super-mario-luso/"><img src="https://img.shields.io/badge/%E2%96%B6%20Jogar%20Demo%202D-WebAssembly%20no%20Navegador-22c55e?style=for-the-badge" alt="Jogar Demo 2D no Navegador" /></a>
+  <a href="https://lusocodigo.org/"><img src="https://img.shields.io/badge/Site%20Oficial-lusocodigo.org-0d9488?style=for-the-badge" alt="Site Oficial" /></a>
+  <a href="https://pypi.org/project/lusocodigo/"><img src="https://img.shields.io/pypi/v/lusocodigo?style=for-the-badge&label=PyPI&color=e5b94e" alt="PyPI" /></a>
+</p>
+
+<p align="center">
+  <a href="https://lusocodigo.org/jogos/super-mario-luso/">
+    <img src="https://lusocodigo.org/assets/preview-super-mario-luso.png" alt="Super Mário Luso 2D escrito em LusoCódigo a correr em WebAssembly" width="720" />
+  </a>
 </p>
 
 ---
@@ -15,7 +27,7 @@
 
 O **LusoCódigo** é um projeto aberto e voluntário (sob **Licença MIT**) criado para remover a barreira linguística no ensino da programação e contribuir para a autonomia educativa e soberania tecnológica dos países e comunidades de língua portuguesa.
 
-Em vez de obrigar mais de 260 milhões de falantes de Português a dominar primeiro o inglês técnico para compreender como funciona o computador, o LusoCódigo separa claramente a linguagem da arquitetura através de tabelas externas em texto estruturado validadas por esquema — permitindo aprender toda a cadeia da computação, do binário visual ao alto nível, em **Português Clássico e rigoroso**.
+Em vez de obrigar mais de 260 milhões de falantes de Português a dominar primeiro o inglês técnico para compreender como funciona o computador, o LusoCódigo separa claramente a linguagem da arquitetura através de tabelas externas em texto estruturado validadas por esquema — permitindo aprender toda a cadeia da computação, do binário visual ao alto nível, em **LusoCódigo (linguagem 100% Português)**.
 
 ## Arquitetura em 7 Níveis Pedagógicos
 
